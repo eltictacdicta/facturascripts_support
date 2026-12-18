@@ -1,0 +1,17 @@
+# Plugin facturascripts_support
+
+# MenuTemplate
+content: "Content"
+created: "Created"
+created-with: "Created with"
+empty: "Empty"
+modified: "Modified"
+page-processed-in: "Page processed in"
+profile: "Profile"
+queries: "Queries"
+quick-access: "Quick access"
+sql-queries: "SQL queries"
+transactions: "Transactions"
+updates-available: "Updates available"
+version: "Version"
+article: "Article"
